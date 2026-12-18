@@ -42,5 +42,6 @@ public class Main {
         }
 
         b.informe(50);
+        System.out.println("Código de salida: " + 0);
     }
 }
