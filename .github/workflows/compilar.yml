@@ -28,7 +28,7 @@ jobs:
       - name: Comprobar la salida
         run: |
           java -cp out Main > salida.txt
-          grep -F "Prestamos:" salida.txt
+          grep -F "Prestamo:" salida.txt
           grep -F "ya esta prestado" salida.txt
           grep -F "ha llegado al maximo de prestamos" salida.txt
           grep -F "multa:" salida.txt
