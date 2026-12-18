@@ -24,3 +24,17 @@ jobs:
 
       - name: Ejecutar
         run: java -cp out Main
+
+      - name: Comprobar la salida
+        run: |
+          java -cp out Main > salida.txt
+          grep -F "Prestamo:" salida.txt
+          grep -F "ya esta prestado" salida.txt
+          grep -F "ha llegado al maximo de prestamos" salida.txt
+          grep -F "multa:" salida.txt
+          grep -F "Multas pendientes:" salida.txt
+          grep -F "Libros:" salida.txt
+          grep -F "Prestamos activos" salida.txt
+          grep -F "Novedades disponibles" salida.txt
+          grep -F "Socios" salida.txt
+          grep -F "Devoluciones registradas:" salida.txt
