@@ -31,7 +31,7 @@ jobs:
           grep -F "Prestamo:" salida.txt
           grep -F "ya esta prestado" salida.txt
           grep -F "ha llegado al maximo de prestamos" salida.txt
-          grep -F "multa:" salida.txt
+          grep -F "multa: 025" salida.txt
           grep -F "Multas pendientes:" salida.txt
           grep -F "Libros:" salida.txt
           grep -F "Prestamos activos" salida.txt
